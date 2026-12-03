@@ -1,0 +1,11 @@
+name: waveformer
+kind: model-provider
+version: 1.0.0
+description: Waveformer AI as a Hermes model provider — OpenAI-compatible inference with strict Zero Data Retention (Kimi-K3.1-Pro 1M context, DeepSeek-V4.1-Flash)
+author: Waveformer AI
+requires_hermes: ">=0.22.5"
+requires_env:
+  - name: WAVEFORMER_API_KEY
+    description: Waveformer API key (create one at https://waveformer.ai/console)
+    url: https://waveformer.ai/console
+    secret: true
